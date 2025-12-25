@@ -1,0 +1,14 @@
+# Python version
+python>=3.8
+
+# PostgreSQL Python driver (optional but recommended)
+psycopg2-binary
+
+# Standard Library Modules (used in this project)
+argparse
+subprocess
+datetime
+gzip
+shutil
+os
+logging

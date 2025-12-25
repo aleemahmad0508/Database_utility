@@ -1,0 +1,18 @@
+2025-12-25 21:08:37,340 - INFO - PostgreSQL backup started
+2025-12-25 21:08:43,875 - ERROR - Backup failed: Command '['pg_dump', '-h', 'localhost', '-p', '5432', '-U', 'postgres', 'project']' returned non-zero exit status 1.
+2025-12-25 21:09:28,649 - INFO - PostgreSQL backup started
+2025-12-25 21:09:32,725 - ERROR - Backup failed: Command '['pg_dump', '-h', 'localhost', '-p', '5432', '-U', 'postgres', 'project']' returned non-zero exit status 1.
+2025-12-25 21:11:33,791 - INFO - PostgreSQL restore started
+2025-12-25 21:11:42,233 - ERROR - Restore failed: Command '['psql', '-h', 'localhost', '-p', '5432', '-U', 'postgres', '-d', 'project']' returned non-zero exit status 2.
+2025-12-25 21:12:13,573 - INFO - PostgreSQL restore started
+2025-12-25 21:12:17,225 - ERROR - Restore failed: Command '['psql', '-h', 'localhost', '-p', '5432', '-U', 'postgres', '-d', 'project']' returned non-zero exit status 2.
+2025-12-25 21:12:55,068 - INFO - PostgreSQL restore started
+2025-12-25 21:13:01,388 - ERROR - Restore failed: Command '['psql', '-h', 'localhost', '-p', '5432', '-U', 'postgres', '-d', 'project']' returned non-zero exit status 2.
+2025-12-25 21:13:57,902 - INFO - PostgreSQL backup started
+2025-12-25 21:14:04,024 - ERROR - Backup failed: Command '['pg_dump', '-h', 'localhost', '-p', '5432', '-U', 'postgres', 'project']' returned non-zero exit status 1.
+2025-12-25 21:14:25,867 - INFO - PostgreSQL backup started
+2025-12-25 21:14:30,740 - INFO - Backup completed: backups/postgres_backup_20251225_211425.sql.gz
+2025-12-25 21:15:02,764 - INFO - PostgreSQL backup started
+2025-12-25 21:15:10,947 - INFO - Backup completed: backups/postgres_backup_20251225_211502.sql.gz
+2025-12-25 21:16:42,236 - INFO - PostgreSQL restore started
+2025-12-25 21:16:49,857 - INFO - Restore completed successfully. SQL file saved in restore/postgres_backup_20251225_211502.sql
